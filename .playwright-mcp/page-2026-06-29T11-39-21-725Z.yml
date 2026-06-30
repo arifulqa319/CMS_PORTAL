@@ -1,0 +1,303 @@
+- generic [ref=e3]:
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - button [ref=e36] [cursor=pointer]:
+        - img [ref=e37]
+      - generic [ref=e39]:
+        - link [ref=e40] [cursor=pointer]:
+          - /url: /
+          - img [ref=e41]
+        - generic [ref=e42]: v2.3.0
+    - generic [ref=e43]:
+      - button [ref=e45] [cursor=pointer]:
+        - img [ref=e46]
+      - button [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+      - button [ref=e56] [cursor=pointer]:
+        - img [ref=e57]
+      - link [ref=e60] [cursor=pointer]:
+        - /url: /dispatch-panel
+        - img [ref=e61]
+      - link "1506 pending refunds" [ref=e65] [cursor=pointer]:
+        - /url: /refund
+        - img [ref=e66]
+        - generic [ref=e68]:
+          - text: "1506"
+          - generic [ref=e69]: pending refunds
+      - button "Ariful Islam" [ref=e71] [cursor=pointer]
+  - generic [ref=e72]:
+    - generic [ref=e74]:
+      - searchbox "Search here. ( e.g. dashboard )" [ref=e76]
+      - link " Dashboard" [ref=e78] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e79]: 
+        - text: Dashboard
+      - heading " Sub Dashboard" [level=2] [ref=e82]:
+        - button " Sub Dashboard" [ref=e83] [cursor=pointer]:
+          - generic [ref=e84]: 
+          - text: Sub Dashboard
+      - heading " Integration" [level=2] [ref=e87]:
+        - button " Integration" [ref=e88] [cursor=pointer]:
+          - generic [ref=e89]: 
+          - text: Integration
+      - heading " Parcel Dashboard" [level=2] [ref=e92]:
+        - button " Parcel Dashboard" [ref=e93] [cursor=pointer]:
+          - generic [ref=e94]: 
+          - text: Parcel Dashboard
+      - heading " Reports" [level=2] [ref=e97]:
+        - button " Reports" [ref=e98] [cursor=pointer]:
+          - generic [ref=e99]: 
+          - text: Reports
+      - link " Resell Order Dashboard" [ref=e101] [cursor=pointer]:
+        - /url: /resell-order-dashboard
+        - generic [ref=e102]: 
+        - text: Resell Order Dashboard
+      - heading " Leaderboard" [level=2] [ref=e105]:
+        - button " Leaderboard" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: 
+          - text: Leaderboard
+      - link " Live Rider Tracking" [ref=e109] [cursor=pointer]:
+        - /url: /rider-dashboard
+        - generic [ref=e110]: 
+        - text: Live Rider Tracking
+      - link " Order History" [ref=e112] [cursor=pointer]:
+        - /url: /order-dispatch
+        - generic [ref=e113]: 
+        - text: Order History
+      - link " Order Heatmap" [ref=e115] [cursor=pointer]:
+        - /url: /order-heatmap
+        - generic [ref=e116]: 
+        - text: Order Heatmap
+      - link " Customers" [ref=e118] [cursor=pointer]:
+        - /url: /user-profile
+        - generic [ref=e119]: 
+        - text: Customers
+      - heading " Restaurant" [level=2] [ref=e122]:
+        - button " Restaurant" [ref=e123] [cursor=pointer]:
+          - generic [ref=e124]: 
+          - text: Restaurant
+      - heading " Branch Menu Management" [level=2] [ref=e127]:
+        - button " Branch Menu Management" [ref=e128] [cursor=pointer]:
+          - generic [ref=e129]: 
+          - text: Branch Menu Management
+      - heading " Restaurant Menu Management" [level=2] [ref=e132]:
+        - button " Restaurant Menu Management" [ref=e133] [cursor=pointer]:
+          - generic [ref=e134]: 
+          - text: Restaurant Menu Management
+      - link " Reels" [ref=e136] [cursor=pointer]:
+        - /url: /reel
+        - generic [ref=e137]: 
+        - text: Reels
+      - link " Campaigns" [ref=e139] [cursor=pointer]:
+        - /url: /campaign
+        - generic [ref=e140]: 
+        - text: Campaigns
+      - heading " Notifications" [level=2] [ref=e143]:
+        - button " Notifications" [ref=e144] [cursor=pointer]:
+          - generic [ref=e145]: 
+          - text: Notifications
+      - heading " Reviews" [level=2] [ref=e148]:
+        - button " Reviews" [ref=e149] [cursor=pointer]:
+          - generic [ref=e150]: 
+          - text: Reviews
+      - heading " Payments" [level=2] [ref=e153]:
+        - button " Payments" [ref=e154] [cursor=pointer]:
+          - generic [ref=e155]: 
+          - text: Payments
+      - heading " Riders" [level=2] [ref=e158]:
+        - button " Riders" [ref=e159] [cursor=pointer]:
+          - generic [ref=e160]: 
+          - text: Riders
+      - heading " Rider Settings" [level=2] [ref=e163]:
+        - button " Rider Settings" [ref=e164] [cursor=pointer]:
+          - generic [ref=e165]: 
+          - text: Rider Settings
+      - heading " Shift Setting" [level=2] [ref=e168]:
+        - button " Shift Setting" [ref=e169] [cursor=pointer]:
+          - generic [ref=e170]: 
+          - text: Shift Setting
+      - heading " Rider Quest" [level=2] [ref=e173]:
+        - button " Rider Quest" [ref=e174] [cursor=pointer]:
+          - generic [ref=e175]: 
+          - text: Rider Quest
+      - heading " Rider Batching" [level=2] [ref=e178]:
+        - button " Rider Batching" [ref=e179] [cursor=pointer]:
+          - generic [ref=e180]: 
+          - text: Rider Batching
+      - heading " Delivery Settings" [level=2] [ref=e183]:
+        - button " Delivery Settings" [ref=e184] [cursor=pointer]:
+          - generic [ref=e185]: 
+          - text: Delivery Settings
+      - heading " Rider Wallet Settings" [level=2] [ref=e188]:
+        - button " Rider Wallet Settings" [ref=e189] [cursor=pointer]:
+          - generic [ref=e190]: 
+          - text: Rider Wallet Settings
+      - heading " Help Center" [level=2] [ref=e193]:
+        - button " Help Center" [ref=e194] [cursor=pointer]:
+          - generic [ref=e195]: 
+          - text: Help Center
+      - heading " Shift Management" [level=2] [ref=e198]:
+        - button " Shift Management" [ref=e199] [cursor=pointer]:
+          - generic [ref=e200]: 
+          - text: Shift Management
+      - heading " Promotion" [level=2] [ref=e203]:
+        - button " Promotion" [ref=e204] [cursor=pointer]:
+          - generic [ref=e205]: 
+          - text: Promotion
+      - heading " Reward Point" [level=2] [ref=e208]:
+        - button " Reward Point" [ref=e209] [cursor=pointer]:
+          - generic [ref=e210]: 
+          - text: Reward Point
+      - heading " Subscriptions" [level=2] [ref=e213]:
+        - button " Subscriptions" [ref=e214] [cursor=pointer]:
+          - generic [ref=e215]: 
+          - text: Subscriptions
+      - heading " Voucher" [level=2] [ref=e218]:
+        - button " Voucher" [ref=e219] [cursor=pointer]:
+          - generic [ref=e220]: 
+          - text: Voucher
+      - heading " Order Settings" [level=2] [ref=e223]:
+        - button " Order Settings" [ref=e224] [cursor=pointer]:
+          - generic [ref=e225]: 
+          - text: Order Settings
+      - heading " System Settings" [level=2] [ref=e228]:
+        - button " System Settings" [ref=e229] [cursor=pointer]:
+          - generic [ref=e230]: 
+          - text: System Settings
+      - heading " Product Management" [level=2] [ref=e233]:
+        - button " Product Management" [ref=e234] [cursor=pointer]:
+          - generic [ref=e235]: 
+          - text: Product Management
+      - heading " Auth" [level=2] [ref=e238]:
+        - button " Auth" [ref=e239] [cursor=pointer]:
+          - generic [ref=e240]: 
+          - text: Auth
+      - heading " Disbursement" [level=2] [ref=e243]:
+        - button " Disbursement" [ref=e244] [cursor=pointer]:
+          - generic [ref=e245]: 
+          - text: Disbursement
+      - link " Chat History" [ref=e247] [cursor=pointer]:
+        - /url: / /chat-history
+        - generic [ref=e248]: 
+        - text: Chat History
+      - link " Audit Log" [ref=e250] [cursor=pointer]:
+        - /url: /audit-log
+        - generic [ref=e251]: 
+        - text: Audit Log
+      - heading " Refunds" [level=2] [ref=e254]:
+        - button " Refunds" [ref=e255] [cursor=pointer]:
+          - generic [ref=e256]: 
+          - text: Refunds
+      - heading " Restriction Settings" [level=2] [ref=e259]:
+        - button " Restriction Settings" [ref=e260] [cursor=pointer]:
+          - generic [ref=e261]: 
+          - text: Restriction Settings
+      - heading " User Settings" [level=2] [ref=e264]:
+        - button " User Settings" [ref=e265] [cursor=pointer]:
+          - generic [ref=e266]: 
+          - text: User Settings
+      - link " Resell Offers History" [ref=e268] [cursor=pointer]:
+        - /url: /resell-offers-history
+        - generic [ref=e269]: 
+        - text: Resell Offers History
+      - heading " UI Management" [level=2] [ref=e272]:
+        - button " UI Management" [ref=e273] [cursor=pointer]:
+          - generic [ref=e274]: 
+          - text: UI Management
+      - heading " Operation Charge" [level=2] [ref=e277]:
+        - button " Operation Charge" [ref=e278] [cursor=pointer]:
+          - generic [ref=e279]: 
+          - text: Operation Charge
+      - heading " Parcel Management" [level=2] [ref=e282]:
+        - button " Parcel Management" [ref=e283] [cursor=pointer]:
+          - generic [ref=e284]: 
+          - text: Parcel Management
+      - link " Referral Settings" [ref=e286] [cursor=pointer]:
+        - /url: "/referral-settings "
+        - generic [ref=e287]: 
+        - text: Referral Settings
+      - heading " Search Settings" [level=2] [ref=e290]:
+        - button " Search Settings" [ref=e291] [cursor=pointer]:
+          - generic [ref=e292]: 
+          - text: Search Settings
+      - heading " Sportix" [level=2] [ref=e295]:
+        - button " Sportix" [ref=e296] [cursor=pointer]:
+          - generic [ref=e297]: 
+          - text: Sportix
+    - generic [ref=e299]:
+      - generic [ref=e300]:
+        - link [ref=e303] [cursor=pointer]:
+          - /url: /
+          - img [ref=e304]
+        - generic [ref=e307]: /
+        - generic [ref=e309]: Dashboard
+      - heading "Dashboard" [level=4] [ref=e312]
+      - generic [ref=e313]:
+        - generic [ref=e318]:
+          - generic [ref=e324]:
+            - generic [ref=e325]:
+              - generic [ref=e326]: Search by city
+              - combobox [ref=e328]
+            - img [ref=e332]
+          - generic [ref=e334]:
+            - button "Filter" [ref=e335] [cursor=pointer]
+            - button "Reset" [ref=e336] [cursor=pointer]
+            - button "Refresh" [ref=e337] [cursor=pointer]
+        - generic [ref=e341]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - generic [ref=e347]:
+                - img [ref=e350]
+                - generic [ref=e353]:
+                  - generic [ref=e354]: "670"
+                  - generic [ref=e355]:
+                    - generic [ref=e356]: Total Partner
+                    - link "More" [ref=e358] [cursor=pointer]:
+                      - /url: /branches
+                      - text: More
+                      - img [ref=e359]
+              - generic [ref=e363]:
+                - img [ref=e366]
+                - generic [ref=e368]:
+                  - generic [ref=e369]: "1111"
+                  - generic [ref=e370]:
+                    - generic [ref=e371]: Total user
+                    - link "More" [ref=e373] [cursor=pointer]:
+                      - /url: /user-profile
+                      - text: More
+                      - img [ref=e374]
+            - generic [ref=e376]:
+              - generic [ref=e379]:
+                - img [ref=e382]
+                - generic [ref=e387]:
+                  - generic [ref=e388]: "59439"
+                  - generic [ref=e389]:
+                    - generic [ref=e390]: Total order
+                    - link "More" [ref=e392] [cursor=pointer]:
+                      - /url: /order-dispatch
+                      - text: More
+                      - img [ref=e393]
+              - generic [ref=e397]:
+                - img [ref=e400]
+                - generic [ref=e405]:
+                  - generic [ref=e406]: "7163"
+                  - generic [ref=e407]:
+                    - generic [ref=e408]: Total delivered
+                    - link "More" [ref=e410] [cursor=pointer]:
+                      - /url: /order-dispatch?isDelivered=true
+                      - text: More
+                      - img [ref=e411]
+          - generic [ref=e415]:
+            - generic [ref=e416]:
+              - generic [ref=e417]: Order summary
+              - combobox [ref=e419]:
+                - option "Last 7 days" [selected]
+                - option "Last 30 days"
+            - img [ref=e421]
+  - generic [ref=e423] [cursor=pointer]:
+    - alert [ref=e424]:
+      - img [ref=e426]
+      - generic [ref=e428]: Successfully logged in
+    - button "close" [ref=e429]:
+      - img [ref=e430]
+    - progressbar "notification timer" [ref=e432]
